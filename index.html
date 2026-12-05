@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>entre:dos — Diseño y desarrollo web</title>
+  <meta name="description" content="Somos dos diseñadoras interactivas. Diseñamos y construimos tu web, de la idea hasta que está publicada.">
+  <meta name="theme-color" content="#0a1714">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d8f531'/%3E%3Ccircle cx='32' cy='21' r='7.5' fill='%230a1714'/%3E%3Ccircle cx='32' cy='43' r='7.5' fill='%230a1714'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="loading">
+
+  <!-- ============ CARGA ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="typing"><i></i><i></i></span>
+      <span class="loader-text mono" id="loaderText"></span>
+    </div>
+  </div>
+
+  <!-- Cursor: los dos puntos -->
+  <div class="cursor" aria-hidden="true"><i class="c1"></i><i class="c2"></i></div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="entre:dos, ir al inicio">
+      <span class="logo-entre">entre</span><span class="logo-colon" aria-hidden="true"><i></i><i></i></span><span class="logo-dos">dos</span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#proceso" class="nav-link">Proceso</a>
+      <a href="#casos" class="nav-link">Casos</a>
+      <a href="#hablemos" class="btn btn-ghost" data-magnetic><span class="dots" aria-hidden="true"><i></i><i></i></span>Hablemos</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="hero">
+      <canvas class="hero-dots" id="heroDots" aria-hidden="true"></canvas>
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="glow glow-b" aria-hidden="true"></div>
+
+      <div class="hero-inner wrap" id="heroInner">
+        <p class="eyebrow mono" data-reveal>Estudio de diseño web · Somos dos</p>
+        <h1 class="hero-title" data-split>Tu negocio ya es bueno. Hagamos que <em class="grad-text">internet</em> lo sepa.</h1>
+        <p class="hero-sub" data-reveal style="--d:.5s">Somos dos diseñadoras interactivas. Diseñamos y construimos tu web, de la idea hasta que está publicada.</p>
+        <div class="hero-cta" data-reveal style="--d:.65s">
+          <a href="#hablemos" class="btn btn-lime" data-magnetic>Quiero mi web</a>
+          <a href="#casos" class="link-u">Ver casos</a>
+        </div>
+      </div>
+
+      <div class="hero-foot wrap mono" aria-hidden="true">
+        <span class="scroll-hint"><span class="mouse"><i></i></span> Desliza</span>
+        <span class="status"><span class="typing sm"><i></i><i></i></span> <span id="typeStatus">escribiendo tu web</span><span class="caret"></span></span>
+      </div>
+    </section>
+
+    <!-- ============ DOS PUNTOS (scroll) ============ -->
+    <section class="duo" id="duo" aria-label="Por qué entre:dos">
+      <div class="duo-sticky">
+        <p class="duo-eyebrow eyebrow mono">Isotipo · dos puntos</p>
+        <div class="duo-stage" id="duoStage" aria-hidden="true">
+          <span class="duo-word duo-entre">entre</span><span class="duo-colon" id="duoColon"><span class="duo-dot dot-a"><span class="ball"></span><span class="lbl"><span>tú</span></span></span><span class="duo-dot dot-b"><span class="ball"></span><span class="lbl"><span>nosotras</span></span></span></span><span class="duo-word duo-dos">dos</span>
+        </div>
+        <div class="duo-captions">
+          <p class="cap" data-cap="0">En español, <span class="mono hl">":"</span> se llama <em>dos puntos</em>.</p>
+          <p class="cap" data-cap="1">Un punto eres <em class="t-mag">tú</em>, con tu negocio. El otro somos <em class="t-blue">nosotras</em>, con tu web.</p>
+          <p class="cap" data-cap="2">Hablas directo con quienes la hacen. Sin intermediarios: <em class="grad-text">entre dos</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUESINA ============ -->
+    <section class="marquee" aria-hidden="true">
+      <div class="mq-row" data-dir="1">
+        <div class="mq-track">
+          <span>Diseño web</span><span class="mq-sep"><i></i><i></i></span>
+          <span>Desarrollo</span><span class="mq-sep"><i></i><i></i></span>
+          <span>Tiendas online</span><span class="mq-sep"><i></i><i></i></span>
+          <span>SEO local</span><span class="mq-sep"><i></i><i></i></span>
+          <span>Animación</span><span class="mq-sep"><i></i><i></i></span>
+        </div>
+      </div>
+      <div class="mq-row alt" data-dir="-1">
+        <div class="mq-track">
+          <span>Hecho a mano</span><span class="mq-sep"><i></i><i></i></span>
+          <span>Rápida en el móvil</span><span class="mq-sep"><i></i><i></i></span>
+          <span>De la idea a la web</span><span class="mq-sep"><i></i><i></i></span>
+          <span>Directo con nosotras</span><span class="mq-sep"><i></i><i></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="sec services" id="servicios">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow mono" data-reveal>01 · Servicios</p>
+          <h2 class="h2" data-split>Todo lo que tu web necesita, hecho por las mismas <em class="grad-text">dos</em> personas.</h2>
+        </header>
+
+        <div class="svc-grid">
+          <article class="svc" data-tilt data-reveal>
+            <span class="svc-num mono">01</span>
+            <div class="svc-art art-design" aria-hidden="true">
+              <span class="b b1"><i></i><i></i><i></i></span><span class="b b2"></span><span class="b b3"></span>
+            </div>
+            <h3>Diseño web</h3>
+            <p>Una web que se parece a tu negocio, no a una plantilla. Pensada primero para el móvil, que es donde te buscan.</p>
+            <ul class="tags mono"><li>Interfaz</li><li>Identidad</li><li>Móvil primero</li></ul>
+          </article>
+
+          <article class="svc" data-tilt data-reveal style="--d:.1s">
+            <span class="svc-num mono">02</span>
+            <div class="svc-art art-code" aria-hidden="true">
+              <span class="ln" style="--w:62%"></span>
+              <span class="ln i lime" style="--w:44%"></span>
+              <span class="ln i mag" style="--w:70%"></span>
+              <span class="ln i" style="--w:36%"></span>
+              <span class="ln blue" style="--w:52%"></span>
+              <span class="ln" style="--w:24%"><i class="caret"></i></span>
+            </div>
+            <h3>Desarrollo</h3>
+            <p>La programamos a mano: rápida, ligera y fácil de actualizar. Con animaciones que se sienten, no que estorban.</p>
+            <ul class="tags mono"><li>Código a medida</li><li>Animación</li><li>Velocidad</li></ul>
+          </article>
+
+          <article class="svc" data-tilt data-reveal>
+            <span class="svc-num mono">03</span>
+            <div class="svc-art art-shop" aria-hidden="true">
+              <span class="p"><i></i><b></b></span><span class="p"><i></i><b></b></span><span class="p"><i></i><b></b></span>
+              <span class="cart">3</span>
+            </div>
+            <h3>Tiendas online</h3>
+            <p>Catálogo, pagos y pedidos por WhatsApp. Vender en línea sin complicarte la vida.</p>
+            <ul class="tags mono"><li>E‑commerce</li><li>Pagos</li><li>Catálogo</li></ul>
+          </article>
+
+          <article class="svc" data-tilt data-reveal style="--d:.1s">
+            <span class="svc-num mono">04</span>
+            <div class="svc-art art-seo" aria-hidden="true">
+              <span class="search mono"><span class="q">cafetería cerca de mí</span></span>
+              <span class="pin"><i></i></span>
+            </div>
+            <h3>Que te encuentren</h3>
+            <p>SEO local, Google Maps y tu horario visible en tres segundos. Que quien te busca, te encuentre.</p>
+            <ul class="tags mono"><li>SEO local</li><li>Google</li><li>Analítica</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO (scroll) ============ -->
+    <section class="process" id="proceso">
+      <div class="process-sticky wrap">
+        <div class="process-copy">
+          <p class="eyebrow mono">02 · Proceso</p>
+          <h2 class="h2">De la idea a la web, <em class="grad-text">entre dos</em>.</h2>
+          <ol class="steps">
+            <li class="step active"><span class="mono">01</span><div><h3>Hablamos</h3><p>Nos cuentas tu negocio, tus clientes y lo que quieres lograr. Una llamada, sin tecnicismos.</p></div></li>
+            <li class="step"><span class="mono">02</span><div><h3>Diseñamos</h3><p>Primero el boceto, luego el color. Ves cómo será tu web antes de escribir una línea de código.</p></div></li>
+            <li class="step"><span class="mono">03</span><div><h3>Construimos</h3><p>La programamos con animaciones, velocidad y todo listo para el móvil.</p></div></li>
+            <li class="step"><span class="mono">04</span><div><h3>Publicamos</h3><p>Dominio, hosting y Google. Te la entregamos funcionando y te enseñamos a usarla.</p></div></li>
+          </ol>
+          <div class="process-bar" aria-hidden="true"><span id="processBar"></span></div>
+        </div>
+
+        <div class="browser" id="browser" data-stage="0" aria-hidden="true">
+          <div class="br-top">
+            <span class="br-dots"><i></i><i></i><i></i></span>
+            <div class="br-url mono"><span class="lock"></span><span id="brUrl">tunegocio.com</span></div>
+          </div>
+          <div class="br-body">
+            <!-- 0 · Hablamos -->
+            <div class="br-chat">
+              <span class="bc me">Tengo una cafetería y nadie me encuentra en Google.</span>
+              <span class="bc them"><span class="dots"><i></i><i></i></span>Cuéntanos todo. ¿Quién te visita?</span>
+              <span class="bc me">Gente del barrio y de las oficinas de enfrente.</span>
+              <span class="bc them typing-b"><span class="typing"><i></i><i></i></span></span>
+            </div>
+            <!-- 1-3 · Sitio -->
+            <div class="br-site">
+              <div class="s-nav"><span class="s-logo wf"></span><span class="s-links"><i class="wf"></i><i class="wf"></i><i class="wf"></i></span></div>
+              <div class="s-hero">
+                <div class="s-text">
+                  <span class="s-h wf">Pan y café</span>
+                  <span class="s-h wf">desde las 7.</span>
+                  <span class="s-p wf"></span>
+                  <span class="s-p wf short"></span>
+                  <span class="s-btn wf">Ver menú</span>
+                </div>
+                <div class="s-img wf"></div>
+              </div>
+              <div class="s-cards"><span class="wf"></span><span class="wf"></span><span class="wf"></span></div>
+            </div>
+            <div class="br-code mono">
+              <span class="cl"><b class="k">&lt;header</b> <b class="a">class</b>=<b class="s">"hero"</b><b class="k">&gt;</b></span>
+              <span class="cl i1"><b class="k">&lt;h1&gt;</b>Pan y café desde las 7.<b class="k">&lt;/h1&gt;</b></span>
+              <span class="cl i1"><b class="k">&lt;a</b> <b class="a">href</b>=<b class="s">"#menu"</b><b class="k">&gt;</b>Ver menú<b class="k">&lt;/a&gt;</b></span>
+              <span class="cl"><b class="k">&lt;/header&gt;</b></span>
+              <span class="cl">&nbsp;</span>
+              <span class="cl"><b class="c">/* entra suave con el scroll */</b></span>
+              <span class="cl"><b class="a">.hero</b> {</span>
+              <span class="cl i1">animation: <b class="s">subir</b> .8s;</span>
+              <span class="cl i1">animation-timeline: <b class="s">view()</b>;</span>
+              <span class="cl">}<i class="caret"></i></span>
+            </div>
+            <div class="br-badge mono"><span class="dots"><i></i><i></i></span>publicada · tunegocio.com</div>
+            <div class="confetti" id="confetti"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASOS (scroll horizontal) ============ -->
+    <!-- Reemplazar con proyectos reales: nombre del cliente, tipo de proyecto y captura/mockup. -->
+    <section class="cases" id="casos">
+      <div class="cases-sticky">
+        <header class="cases-head wrap">
+          <p class="eyebrow mono">03 · Casos</p>
+          <h2 class="h2">Negocios buenos, ahora también <em class="grad-text">en línea</em>.</h2>
+        </header>
+        <div class="cases-track" id="casesTrack">
+
+          <article class="case" style="--bg:#f3e6d3;--fg:#3b1f12;--a1:#e0662b;--a2:#f2b33d">
+            <div class="case-mock"><div class="page">
+              <div class="m-nav"><b>Café</b><span><i></i><i></i><i></i></span></div>
+              <div class="m-title">Pan y café<br>desde las 7.</div>
+              <div class="m-btn">Ver menú</div>
+              <div class="m-img"></div>
+              <div class="m-row"><span></span><span></span><span></span></div>
+              <div class="m-img alt"></div>
+              <div class="m-lines"><i></i><i></i><i></i></div>
+            </div></div>
+            <div class="case-meta"><h3>Cafetería de barrio</h3><span class="mono">Web + menú digital</span></div>
+          </article>
+
+          <article class="case" style="--bg:#ece8ff;--fg:#2a1f5c;--a1:#8a5cf6;--a2:#ff9ad5">
+            <div class="case-mock"><div class="page">
+              <div class="m-nav"><b>Yoga</b><span><i></i><i></i><i></i></span></div>
+              <div class="m-title">Respira.<br>Reserva tu clase.</div>
+              <div class="m-btn">Reservar</div>
+              <div class="m-img round"></div>
+              <div class="m-row"><span></span><span></span><span></span></div>
+              <div class="m-img alt"></div>
+              <div class="m-lines"><i></i><i></i><i></i></div>
+            </div></div>
+            <div class="case-meta"><h3>Estudio de yoga</h3><span class="mono">Web + reservas</span></div>
+          </article>
+
+          <article class="case" style="--bg:#161a1d;--fg:#f3f3f3;--a1:#ff7a1a;--a2:#ffd23f">
+            <div class="case-mock"><div class="page">
+              <div class="m-nav"><b>Taller</b><span><i></i><i></i><i></i></span></div>
+              <div class="m-title">Tu coche,<br>listo hoy.</div>
+              <div class="m-btn">Pedir cita</div>
+              <div class="m-img"></div>
+              <div class="m-row"><span></span><span></span><span></span></div>
+              <div class="m-img alt"></div>
+              <div class="m-lines"><i></i><i></i><i></i></div>
+            </div></div>
+            <div class="case-meta"><h3>Taller mecánico</h3><span class="mono">Web + citas por WhatsApp</span></div>
+          </article>
+
+          <article class="case" style="--bg:#ffe6ee;--fg:#5a0f2e;--a1:#ff3d8b;--a2:#2fbf71">
+            <div class="case-mock"><div class="page">
+              <div class="m-nav"><b>Flores</b><span><i></i><i></i><i></i></span></div>
+              <div class="m-title">Flores que<br>llegan hoy.</div>
+              <div class="m-btn">Comprar</div>
+              <div class="m-img round"></div>
+              <div class="m-row"><span></span><span></span><span></span></div>
+              <div class="m-img alt"></div>
+              <div class="m-lines"><i></i><i></i><i></i></div>
+            </div></div>
+            <div class="case-meta"><h3>Floristería</h3><span class="mono">Tienda online</span></div>
+          </article>
+
+          <article class="case" style="--bg:#e4f6ff;--fg:#0b3a52;--a1:#1fa8e0;--a2:#0ea5a4">
+            <div class="case-mock"><div class="page">
+              <div class="m-nav"><b>Dental</b><span><i></i><i></i><i></i></span></div>
+              <div class="m-title">Sonríe<br>sin esperas.</div>
+              <div class="m-btn">Agendar</div>
+              <div class="m-img"></div>
+              <div class="m-row"><span></span><span></span><span></span></div>
+              <div class="m-img alt"></div>
+              <div class="m-lines"><i></i><i></i><i></i></div>
+            </div></div>
+            <div class="case-meta"><h3>Consultorio dental</h3><span class="mono">Web + SEO local</span></div>
+          </article>
+
+          <a class="case case-cta" href="#hablemos">
+            <span class="cta-dots" aria-hidden="true"><i></i><i></i></span>
+            <span class="cta-text">¿El tuyo es<br>el siguiente?</span>
+            <span class="mono cta-link">Hablemos →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONSEJO (scrub) ============ -->
+    <section class="tip" id="tip">
+      <div class="wrap">
+        <p class="eyebrow mono">Consejo · gratis</p>
+        <p class="tip-text" id="tipText">Si tu horario no se ve en 3 segundos, <em>no existe.</em></p>
+        <p class="tip-note mono">— Uno de los muchos que te daremos.</p>
+      </div>
+    </section>
+
+    <!-- ============ PATRÓN · UN PAR ENCENDIDO ============ -->
+    <section class="pattern" id="pattern">
+      <canvas class="pattern-canvas" id="patternCanvas" aria-hidden="true"></canvas>
+      <div class="wrap pattern-copy">
+        <p class="eyebrow mono" data-reveal>Por qué dos</p>
+        <h2 class="h2" data-split>Entre tantas webs, que se <em class="lime">encienda</em> la tuya.</h2>
+        <ul class="values">
+          <li data-reveal><span class="v-dots" aria-hidden="true"><i></i><i></i></span><h3>Directo</h3><p>Hablas con quienes diseñan y programan. Nadie traduce tu idea por el camino.</p></li>
+          <li data-reveal style="--d:.1s"><span class="v-dots" aria-hidden="true"><i></i><i></i></span><h3>Claro</h3><p>Tu horario, tu ubicación y tu WhatsApp, a un toque. Lo importante, primero.</p></li>
+          <li data-reveal style="--d:.2s"><span class="v-dots" aria-hidden="true"><i></i><i></i></span><h3>Vivo</h3><p>Animaciones con intención: guían, no distraen. Tu web se siente cuidada.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ HABLEMOS ============ -->
+    <section class="sec contact" id="hablemos">
+      <div class="wrap contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow mono" data-reveal>04 · Hablemos</p>
+          <h2 class="h2 xl" data-split>¿Hacemos tu web <em class="grad-text">entre dos</em>?</h2>
+          <p class="lead" data-reveal>Cuéntanos de tu negocio en el chat. Te respondemos nosotras, normalmente el mismo día.</p>
+          <div class="direct mono" data-reveal>
+            <a href="#" class="link-u" id="waDirect">WhatsApp · [WHATSAPP]</a>
+            <a href="mailto:hola@entredos.com" class="link-u">[CORREO]</a>
+          </div>
+        </div>
+
+        <div class="chat" id="chat" data-reveal>
+          <div class="chat-head">
+            <span class="avatar" aria-hidden="true"><i></i><i></i></span>
+            <div><strong>entre:dos</strong><span class="online mono">en línea</span></div>
+          </div>
+          <div class="chat-body" id="chatBody" aria-live="polite"></div>
+          <div class="chat-chips" id="chatChips"></div>
+          <form class="chat-form" id="chatForm" autocomplete="off">
+            <label class="sr-only" for="chatInput">Tu respuesta</label>
+            <input id="chatInput" type="text" placeholder="Escribe aquí…" disabled>
+            <button type="submit" class="send" aria-label="Enviar" disabled><span class="dots"><i></i><i></i></span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p class="footer-tag">De la idea a la web, <em class="grad-text">entre dos.</em></p>
+        <a href="#top" class="btn btn-ghost" data-magnetic>Volver arriba ↑</a>
+      </div>
+      <div class="footer-logo" id="footerLogo" aria-label="entre:dos">
+        <span class="fl-entre" data-chars>entre</span><span class="fl-colon" aria-hidden="true"><i></i><i></i></span><span class="fl-dos" data-chars>dos</span>
+      </div>
+      <div class="footer-bottom mono">
+        <span>© <span id="year">2026</span> entre:dos</span>
+        <span>@entredos</span>
+        <span>Hecha a mano, entre dos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
